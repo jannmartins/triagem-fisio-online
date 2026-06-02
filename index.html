@@ -4,24 +4,331 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Fisio online é pra você? | Dra. Janaina Martins</title>
-    <meta name="description" content="Descubra em 2 minutos se a Fisioterapia Online é indicada para o seu caso. Avaliação rápida com a Dra. Janaina Martins.">
-    <meta property="og:title" content="Triagem: Fisio Online é para você?">
-    <meta property="og:description" content="Faça a triagem rápida e descubra se o tratamento à distância é seguro e indicado para a sua dor atual.">
-    <meta property="og:type" content="website">
-    <meta property="og:image" content="COLE_AQUI_O_LINK_DA_IMAGEM_DE_CAPA.jpg">
-    <!-- Google tag (gtag.js) GA4 NOVA -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M060MGKFKY"></script>
+    
+    <meta name="description" content="Descubra em 2 min se a Fisioterapia Online é indicada para o seu caso.">
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-534659772"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-      gtag('config', 'G-M060MGKFKY');
+      gtag('config', 'G-534659772');
     </script>
-    <!-- Manter antigo para legacy, caso deseje histórico (remova se não quiser)-->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-534659772"></script>
+    
     <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag_old(){dataLayer.push(arguments);}
-      gtag_old('js', new Date());
-      gtag_old('config', 'G-534659772');
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '851854723867896');
+    fbq('track', 'PageView');
     </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --terracotta: #a85939; 
+            --terracotta-dark: #8c472c;
+            --cream-bg: #fffaf5; 
+            --paper-border: #ebdcd0;
+            --black-text: #2d2623;
+            --text-gray: #5c524d;
+            --white: #ffffff;
+            --green: #10b981;
+            --yellow: #eab308;
+            --red: #ef4444;
+            --blue-globe: #3b82f6;
+            --glass-bg: rgba(255, 250, 245, 0.98);
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--terracotta);
+            background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+            background-size: 24px 24px;
+            color: var(--black-text);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+        .container { max-width: 680px; margin: 0 auto; padding: 40px 20px; min-height: 100vh; display: flex; flex-direction: column; }
+        .brand-logo { text-align: center; margin-bottom: 24px; color: var(--cream-bg); animation: slideDown 0.6s ease; }
+        .brand-logo .brand-text { font-family: 'Crimson Pro', serif; font-style: italic; font-size: 34px; font-weight: 600; }
+        .quiz-card { background: var(--glass-bg); border-radius: 24px; padding: 48px; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15); flex-grow: 1; animation: slideUp 0.6s ease; position: relative; }
+        @keyframes slideUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes slideDown { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
+        .hero-collage { position: relative; height: 140px; display: flex; justify-content: center; align-items: center; margin-bottom: 32px; }
+        .sticker { background: var(--white); border: 4px solid var(--white); box-shadow: 2px 6px 15px rgba(0,0,0,0.12); display: flex; align-items: center; justify-content: center; position: absolute; }
+        .sticker-laptop { width: 100px; height: 80px; border-radius: 12px; background: #e5e7eb; transform: rotate(-4deg); z-index: 1; }
+        .sticker-globe { width: 60px; height: 60px; border-radius: 50%; background: var(--blue-globe); margin-left: 70px; transform: rotate(8deg); z-index: 2; }
+        .sticker-wifi { width: 55px; height: 55px; border-radius: 50%; background: var(--cream-bg); bottom: 10px; margin-right: 80px; transform: rotate(-12deg); z-index: 3; }
+        h1 { font-family: 'Crimson Pro', serif; font-size: 38px; font-weight: 700; margin-bottom: 12px; line-height: 1.15; }
+        .storytelling p { margin-bottom: 16px; font-size: 17px; }
+        .highlight-box { background: var(--white); border-left: 6px solid var(--terracotta); padding: 24px; border-radius: 8px; margin-top: 24px; }
+        .progress-container { display: flex; align-items: center; gap: 16px; margin-bottom: 40px; }
+        .progress-bar { flex-grow: 1; height: 8px; background: var(--paper-border); border-radius: 10px; overflow: hidden; }
+        .progress-fill { height: 100%; background: var(--terracotta); transition: width 0.4s ease; }
+        .question-title { font-family: 'Crimson Pro', serif; font-size: 32px; font-weight: 600; margin-bottom: 12px; line-height: 1.2; }
+        .option { background: var(--white); border: 2px solid var(--paper-border); border-radius: 16px; padding: 20px 24px; margin-bottom: 12px; cursor: pointer; transition: all 0.2s ease; display: flex; align-items: center; gap: 16px; }
+        .option:hover, .option.selected { border-color: var(--terracotta); transform: translateY(-2px); }
+        .option.selected { background: #fffcf9; }
+        .option-checkbox { width: 24px; height: 24px; border: 2px solid #cbd5e1; border-radius: 6px; position: relative; }
+        .option.selected .option-checkbox { background: var(--terracotta); border-color: var(--terracotta); }
+        .option.selected .option-checkbox::after { content: ''; position: absolute; top: 45%; left: 50%; transform: translate(-50%, -50%) rotate(45deg); width: 6px; height: 10px; border-right: 2px solid white; border-bottom: 2px solid white; }
+        .text-input { width: 100%; padding: 20px 24px; border: 2px solid var(--paper-border); border-radius: 16px; font-size: 16px; margin-bottom: 16px; font-family: inherit; }
+        .button { background: var(--black-text); color: var(--cream-bg); border: none; border-radius: 100px; padding: 22px 40px; font-size: 17px; font-weight: 600; cursor: pointer; width: 100%; display: flex; align-items: center; justify-content: center; gap: 12px; }
+        .button:disabled { background: var(--paper-border); color: #94a3b8; cursor: not-allowed; }
+        .spinner { width: 60px; height: 60px; border: 4px solid var(--paper-border); border-top: 4px solid var(--terracotta); border-radius: 50%; animation: spin 1s linear infinite; margin-bottom: 32px; }
+        @keyframes spin { 100% { transform: rotate(360deg); } }
+        .did-you-know { background: var(--white); padding: 24px; border-radius: 16px; border-left: 4px solid var(--yellow); text-align: left; }
+        .result-icon-box { width: 72px; height: 72px; border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 4px solid var(--white); box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        .theme-green .result-icon-box { background: var(--green); }
+        .theme-yellow .result-icon-box { background: var(--yellow); }
+        .theme-red .result-icon-box { background: var(--red); }
+        .result-body { font-size: 17px; line-height: 1.7; color: var(--text-gray); background: var(--white); padding: 32px; border-radius: 16px; margin: 24px 0; border: 1px solid var(--paper-border); }
+        .whatsapp-button { background: #25D366; color: white; display: flex; align-items: center; justify-content: center; gap: 12px; padding: 22px 40px; border-radius: 100px; text-decoration: none; font-weight: 700; font-size: 17px; }
+        .footer { text-align: center; margin-top: 40px; color: var(--cream-bg); font-size: 13px; }
+        .hidden { display: none; }
+        @media (max-width: 640px) { .quiz-card { padding: 32px 20px; } h1 { font-size: 28px; } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="brand-logo"><span class="brand-text">Minha Fisio online</span></div>
+
+        <div id="screen-intro" class="quiz-card">
+            <div class="hero-collage">
+                <div class="sticker sticker-wifi"><i data-lucide="wifi" style="color: var(--terracotta)"></i></div>
+                <div class="sticker sticker-laptop"><i data-lucide="monitor" style="color: #4b5563"></i></div>
+                <div class="sticker sticker-globe"><i data-lucide="globe-2" style="color: white"></i></div>
+            </div>
+            <h1>Fisioterapia online funciona para mim?</h1>
+            <div class="storytelling">
+                <p>A resposta curta é: <strong>depende.</strong></p>
+                <p>Criei este <strong>teste online gratuito</strong> para analisar seu caso específico e descobrir se o que você sente pode ser tratado à distância com segurança.</p>
+                <div class="highlight-box">
+                    <p><strong>Atenção:</strong> Isso não é "vídeo de exercício". É consulta ao vivo e investigação clínica profunda para tratar a raiz da sua dor.</p>
+                </div>
+            </div>
+            <button class="button" onclick="startQuiz()">Descobrir se funciona para mim <i data-lucide="arrow-right"></i></button>
+            <p style="text-align:center; margin-top:15px; font-size:13px; color:var(--terracotta)"><strong>Confidencial e 100% gratuito.</strong></p>
+        </div>
+
+        <div id="screen-questions" class="quiz-card hidden">
+            <div class="progress-container">
+                <div id="question-number" class="question-number" style="font-weight:700; font-size:13px">1 / 6</div>
+                <div class="progress-bar"><div id="progress-fill" class="progress-fill" style="width: 16%"></div></div>
+            </div>
+            <h2 id="question-title" class="question-title"></h2>
+            <div id="question-content"></div>
+            <button id="next-btn" class="button" onclick="nextQuestion()" disabled>Próxima <i data-lucide="chevron-right"></i></button>
+        </div>
+
+        <div id="screen-loading" class="quiz-card hidden">
+            <div style="text-align:center; padding: 40px 0;">
+                <div class="spinner" style="margin: 0 auto 30px;"></div>
+                <h2 style="font-family:'Crimson Pro'; font-size:32px; margin-bottom:20px;">Analisando seu perfil...</h2>
+                <div class="did-you-know">
+                    <span style="font-weight:800; color:var(--yellow); font-size:12px; text-transform:uppercase;">💡 Você sabia?</span>
+                    <p style="font-size:15px; margin-top:10px;">A Fisioterapia Online é tão eficaz quanto a presencial para dores crônicas, ajudando você a recuperar sua rotina sem perder tempo com deslocamentos.</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="screen-result" class="quiz-card hidden">
+            <div class="result-header" style="display:flex; align-items:center; gap:20px;">
+                <div id="result-icon-box" class="result-icon-box"><i id="result-icon" data-lucide="target" style="color:white"></i></div>
+                <h2 id="result-title" style="font-family:'Crimson Pro'; font-size:32px;"></h2>
+            </div>
+            <div id="result-body" class="result-body"></div>
+            <a id="whatsapp-link" href="#" class="whatsapp-button" target="_blank">
+                <i data-lucide="message-circle"></i> <span id="whatsapp-text">Falar com a Dra. Janaina</span>
+            </a>
+            <p id="result-tip" style="text-align:center; font-size:14px; margin-top:20px; font-style:italic; color:var(--text-gray);"></p>
+            <button class="button" onclick="showOptional()" style="background:none; color:var(--terracotta); box-shadow:none; margin-top:10px; font-size:15px;">Deseja descrever melhor sua dor? (Opcional)</button>
+        </div>
+
+        <div id="screen-optional" class="quiz-card hidden">
+            <h2 class="question-title">Quer me contar mais sobre o que sente?</h2>
+            <p style="margin-bottom:20px; color:var(--text-gray)">Isso me ajuda muito a entender seu contexto antes de conversarmos.</p>
+            <textarea id="optional-text" class="text-input" placeholder="Ex: onde dói, quando piora, o que já tentou fazer..." rows="5"></textarea>
+            <button class="button" onclick="sendToWhatsApp(true)" style="background:#25D366; margin-bottom:15px;">Enviar e ir para o WhatsApp</button>
+            <button onclick="sendToWhatsApp(false)" style="width:100%; background:none; border:none; color:var(--text-gray); cursor:pointer; font-weight:600;">Ir direto para o WhatsApp</button>
+        </div>
+
+        <div class="footer">
+            <p><strong>Minha Fisio Online</strong></p>
+            <p>Dra. Janaina Martins • CREFITO: 3255337F</p>
+        </div>
+    </div>
+
+    <script>
+        lucide.createIcons();
+        const WHATSAPP_NUMBER = "5511966519396";
+        let currentQuestion = 0;
+        let answers = {};
+        let resultType = "green";
+
+        const questions = [
+            { id: 1, title: "O que você sente atualmente?", type: "multiple", options: [
+                { value: "coluna", label: "Dor na Coluna (Lombar, Cervical)" },
+                { value: "membros", label: "Dor em Braços, Pernas ou Articulações" },
+                { value: "formigamento", label: "Formigamento ou dormência", flag: "yellow" },
+                { value: "trava", label: "Rigidez ou sensação de travamento" },
+                { value: "fraqueza", label: "Fraqueza muscular ou desequilíbrio" }
+            ]},
+            { id: 2, title: "Há quanto tempo você convive com essa dor ou incômodo?", type: "single", options: [
+                { value: "recente", label: "Menos de 1 mês (começou agora)", flag: "yellow" },
+                { value: "meses", label: "Entre 1 e 6 meses" },
+                { value: "antigo", label: "Há mais de 6 meses ou anos" }
+            ]},
+            { id: 3, title: "O que essa dor ou desconforto mais atrapalha no seu dia?", type: "multiple", options: [
+                { value: "trabalho", label: "Trabalho (sentar, digitar, dirigir)" },
+                { value: "sono", label: "Sono (não acho posição confortável)" },
+                { value: "lazer", label: "Exercícios ou momentos de lazer" },
+                { value: "casa", label: "Tarefas domésticas ou rotina com filhos" }
+            ]},
+            { id: 4, title: "Você já tentou tratar esse problema antes?", type: "single", options: [
+                { value: "nao", label: "Nunca tratei (primeira vez buscando ajuda)" },
+                { value: "sim_melhorou", label: "Já tratei e tive bons resultados antes" },
+                { value: "sim_sem_sucesso", label: "Já tentei de tudo, mas a dor continua" }
+            ]},
+            { id: 5, title: "Como é sua rotina?", type: "single", options: [
+                { value: "home", label: "Trabalho de casa (Home Office)" },
+                { value: "rua", label: "Trabalho presencial ou rotina muito corrida" },
+                { value: "longe", label: "Moro longe de bons especialistas" }
+            ]},
+            { id: 6, title: "Qual o seu nível de comprometimento hoje?", type: "single", options: [
+                { value: "high", label: "Quero voltar a me sentir bem o quanto antes!" },
+                { value: "mid", label: "Estou pesquisando minhas opções" },
+                { value: "low", label: "Só quero tirar uma dúvida rápida" }
+            ]}
+        ];
+
+        function startQuiz() {
+            document.getElementById('screen-intro').classList.add('hidden');
+            document.getElementById('screen-questions').classList.remove('hidden');
+            showQuestion();
+        }
+
+        function showQuestion() {
+            const q = questions[currentQuestion];
+            document.getElementById('question-number').innerText = `${currentQuestion + 1} / 6`;
+            document.getElementById('progress-fill').style.width = `${(currentQuestion + 1) * 16.6}%`;
+            document.getElementById('question-title').innerText = q.title;
+            const container = document.getElementById('question-content');
+            container.innerHTML = "";
+
+            q.options.forEach(opt => {
+                const div = document.createElement('div');
+                div.className = `option ${isSel(q.id, opt.value) ? 'selected' : ''}`;
+                div.innerHTML = `<div class="option-checkbox"></div><div class="option-text">${opt.label}</div>`;
+                div.onclick = () => select(q.id, opt.value, q.type);
+                container.appendChild(div);
+            });
+            document.getElementById('next-btn').disabled = !answers[q.id];
+        }
+
+        function select(qId, val, type) {
+            if (type === 'single') {
+                answers[qId] = val;
+            } else {
+                if (!answers[qId]) answers[qId] = [];
+                const idx = answers[qId].indexOf(val);
+                if (idx > -1) answers[qId].splice(idx, 1);
+                else answers[qId].push(val);
+                if (answers[qId].length === 0) delete answers[qId];
+            }
+            showQuestion();
+        }
+
+        function isSel(qId, val) {
+            if (!answers[qId]) return false;
+            return Array.isArray(answers[qId]) ? answers[qId].includes(val) : answers[qId] === val;
+        }
+
+        function nextQuestion() {
+            if (currentQuestion < 5) {
+                currentQuestion++;
+                showQuestion();
+            } else {
+                processResult();
+            }
+        }
+
+        function processResult() {
+            document.getElementById('screen-questions').classList.add('hidden');
+            document.getElementById('screen-loading').classList.remove('hidden');
+
+            // Lógica de triagem simplificada
+            let hasYellow = false;
+            questions.forEach(q => {
+                const ans = answers[q.id];
+                q.options.forEach(o => {
+                    if (o.flag === "yellow" && (Array.isArray(ans) ? ans.includes(o.value) : ans === o.value)) hasYellow = true;
+                });
+            });
+
+            if (hasYellow) resultType = "yellow";
+            else resultType = "green";
+
+            setTimeout(() => {
+                document.getElementById('screen-loading').classList.add('hidden');
+                document.getElementById('screen-result').classList.remove('hidden');
+                renderResult();
+            }, 4000);
+        }
+
+        function renderResult() {
+            const level = answers[6];
+            const title = document.getElementById('result-title');
+            const body = document.getElementById('result-body');
+            const btn = document.getElementById('whatsapp-text');
+            const tip = document.getElementById('result-tip');
+
+            if (resultType === "green") {
+                document.getElementById('screen-result').className = "quiz-card theme-green";
+                if (level === "high") {
+                    title.innerText = "Excelente! Você tem o perfil ideal 🎉";
+                    body.innerHTML = `<p>O seu caso tem ótima indicação para a fisioterapia online. Como você quer resolver isso rápido, meu método é focado na consistência que o tratamento exige para gerar resultados reais.</p><p>Poupamos seu tempo de deslocamento sem perder o rigor clínico de um consultório.</p><p><strong>Vamos agendar sua avaliação?</strong></p>`;
+                    btn.innerText = "Agendar minha Avaliação Clínica";
+                } else if (level === "mid") {
+                    title.innerText = "Entendi! Pesquisar é uma excelente escolha.";
+                    body.innerHTML = `<p>Muitos pacientes chegam até mim após tentarem "dicas genéricas" na internet. O que eu faço é diferente: é uma <strong>avaliação ao vivo</strong> para tratar a raiz do seu problema.</p><p>Você continua sua pesquisa com o direcionamento de uma especialista.</p><p><strong>Deseja tirar dúvidas sobre como funciona?</strong></p>`;
+                    btn.innerText = "Tirar dúvidas no WhatsApp";
+                    tip.innerText = "Adiar o cuidado faz o corpo criar compensações. Pesquisar é bom, mas agir é o que cura.";
+                } else {
+                    title.innerText = "Tudo pronto para tirar suas dúvidas!";
+                    body.innerHTML = `<p>O seu caso passou nos meus critérios iniciais de segurança. Meu atendimento não são "dicas soltas", mas sessões sérias por vídeo.</p><p>Me chame para batermos um papo rápido. Sem pressão.</p>`;
+                    btn.innerText = "Conversar sem compromisso";
+                }
+            } else {
+                document.getElementById('screen-result').className = "quiz-card theme-yellow";
+                title.innerText = "Preciso de um cuidado extra com você";
+                body.innerHTML = `<p>Notei detalhes que exigem uma conversa um pouco mais aprofundada antes de agendarmos.</p><p><strong>Não precisa se preocupar</strong> — é apenas o meu cuidado clínico para garantir que o online é o ambiente mais seguro para você hoje.</p>`;
+                btn.innerText = "Falar com a Dra. Janaina";
+            }
+            lucide.createIcons();
+        }
+
+        function showOptional() {
+            document.getElementById('screen-result').classList.add('hidden');
+            document.getElementById('screen-optional').classList.remove('hidden');
+        }
+
+        function sendToWhatsApp(withText) {
+            const extra = withText ? document.getElementById('optional-text').value : "";
+            let msg = `Oi Dra. Janaina! Fiz o teste no site. Meu resultado foi ${resultType.toUpperCase()}.`;
+            if (extra) msg += `\n\nMais detalhes: ${extra}`;
+            window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank');
+        }
+    </script>
+</body>
+</html>
