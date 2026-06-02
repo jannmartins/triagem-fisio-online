@@ -6,8 +6,8 @@
     <title>Fisio online é pra você? | Dra. Janaina Martins</title>
     
     <meta name="description" content="Descubra em 2 minutos se a Fisioterapia Online é indicada para o seu caso. Avaliação rápida com a Dra. Janaina Martins.">
-    <meta property="og:title" content="Triagem: Fisio Online é para você?">
-    <meta property="og:description" content="Faça a triagem rápida e descubra se o tratamento à distância é seguro e indicado para a sua dor atual.">
+    <meta property="og:title" content="Teste: Fisio Online é para você?">
+    <meta property="og:description" content="Faça o teste rápido e descubra se o tratamento à distância é seguro e indicado para a sua dor atual.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="COLE_AQUI_O_LINK_DA_IMAGEM_DE_CAPA.jpg">
     
@@ -168,13 +168,6 @@
         }
 
         .sticker-globe i { color: white; width: 32px; height: 32px; }
-
-        .sparkle-icon {
-            position: absolute;
-            color: var(--yellow);
-            filter: drop-shadow(0px 2px 4px rgba(0,0,0,0.1));
-            z-index: 0;
-        }
 
         h1 {
             font-family: 'Crimson Pro', serif;
@@ -608,9 +601,6 @@
             <div class="header">
                 
                 <div class="hero-collage">
-                    <i data-lucide="sparkles" class="sparkle-icon" style="top: 10px; left: 50px; width: 20px; height: 20px;"></i>
-                    <i data-lucide="sparkles" class="sparkle-icon" style="bottom: 20px; right: 60px; width: 28px; height: 28px;"></i>
-                    
                     <div class="sticker sticker-laptop">
                         <i data-lucide="monitor"></i>
                     </div>
@@ -625,7 +615,7 @@
             <div class="storytelling">
                 <p>Essa é a pergunta que quase todo mundo faz. E a resposta é: <strong>depende.</strong></p>
                 <p>A maioria das pessoas não sabe, mas a fisioterapia online funciona para MUITO mais situações do que parece. E você não precisa ficar na dúvida.</p>
-                <p>Criei esta <strong>triagem rápida de 2 minutos</strong> para analisar o SEU caso específico e descobrir se o que você sente pode ser tratado à distância de forma segura e eficaz.</p>
+                <p>Criei este <strong>teste rápido de 2 minutos</strong> para analisar o SEU caso específico e descobrir se o que você sente pode ser tratado à distância de forma segura e eficaz.</p>
                 
                 <div class="highlight-box">
                     <p><strong>Atenção:</strong> tratamento online não é "vídeo de exercício". É consulta ao vivo, investigação clínica profunda e acompanhamento individualizado para tratar a raiz do seu problema.</p>
@@ -641,7 +631,7 @@
             </div>
             
             <div style="text-align: center; margin-top: 12px; font-size: 13px; color: var(--terracotta); display: flex; align-items: center; justify-content: center; gap: 6px; font-weight: 600;">
-                <i data-lucide="lock" style="width: 14px; height: 14px;"></i> Esta triagem é 100% gratuita e confidencial
+                <i data-lucide="lock" style="width: 14px; height: 14px;"></i> Este teste online é 100% gratuito e confidencial
             </div>
         </div>
 
@@ -671,7 +661,7 @@
                 
                 <div class="did-you-know" style="margin-top: 24px;">
                     <span>💡 Você sabia?</span>
-                    <p>Estudos comprovam que a Fisioterapia Online reduz dores de forma tão eficaz quanto o tratamento presencial, ajudando você a ganhar tempo e qualidade de vida.</p>
+                    <p>Estudos comprovam que a Fisioterapia Online reduz dores de forma tão eficaz quanto o tratamento presencial, ajudando você a recuperar sua rotina sem perder tempo com deslocamentos.</p>
                 </div>
             </div>
         </div>
@@ -699,7 +689,6 @@
                     </button>
                 </div>
 
-                <!-- Nova área para as "Dicas Extras" (Itálico) no final do cartão -->
                 <div id="result-tip" class="hidden" style="text-align: center; margin-top: 24px; font-size: 14.5px; font-style: italic; color: var(--text-gray); font-weight: 500; line-height: 1.5; padding: 0 10px;">
                 </div>
             </div>
@@ -721,7 +710,7 @@
             </a>
             
             <a id="skip-link" href="#" style="display: block; text-align: center; color: var(--text-gray); font-weight: 600; text-decoration: none;" target="_blank" rel="noopener noreferrer">
-                Pular esta etapa
+                Ir direto para o WhatsApp
             </a>
         </div>
 
@@ -792,19 +781,19 @@
             },
             {
                 id: 2,
-                title: "Há quanto tempo você convive com isso?",
+                title: "Há quanto tempo você convive com essa dor ou incômodo?",
                 type: "single",
                 options: [
                     { value: "menos_1mes", label: "Menos de 1 mês (começou há pouco)", points: 1, flag: "agudo" },
                     { value: "1a3meses", label: "1 a 3 meses", points: 2 },
                     { value: "3a6meses", label: "3 a 6 meses", points: 3 },
                     { value: "mais_6meses", label: "Mais de 6 meses (já virou rotina)", points: 3 },
-                    { value: "anos", label: "Anos (convivo com isso há muito tempo)", points: 3 }
+                    { value: "anos", label: "Anos (convivo com essa dor/limitação há muito tempo)", points: 3 }
                 ]
             },
             {
                 id: 3,
-                title: "O que isso mais atrapalha no seu dia? (Pode marcar mais de uma)",
+                title: "O que essa dor ou desconforto mais atrapalha no seu dia? (Pode marcar mais de uma)",
                 type: "multiple",
                 options: [
                     { value: "trabalho", label: "Trabalhar (sentar, digitar, reuniões)", points: 1 },
@@ -820,7 +809,7 @@
             },
             {
                 id: 4,
-                title: "Você já tentou tratar isso antes?",
+                title: "Você já tentou tratar esse problema antes?",
                 type: "single",
                 options: [
                     { value: "nunca", label: "Nunca tratei (é a primeira vez que busco ajuda)", points: 2, flag: "primeira_vez" },
@@ -849,7 +838,7 @@
                 title: "O quanto você está comprometido com seu tratamento?",
                 type: "single",
                 options: [
-                    { value: "resolver_rapido", label: "Quero resolver isso o quanto antes!", points: 5 },
+                    { value: "resolver_rapido", label: "Quero voltar a me sentir bem o quanto antes!", points: 5 },
                     { value: "pesquisando", label: "Estou pesquisando minhas opções", points: 2 },
                     { value: "duvida", label: "Só quero tirar uma dúvida", points: 1 }
                 ]
@@ -904,7 +893,7 @@
                     textDiv.id = 'other-text-container';
                     textDiv.className = 'hidden';
                     textDiv.style.marginTop = '16px';
-                    textDiv.innerHTML = '<textarea id="other-text-input" class="text-input" placeholder="Me conta resumidamente o que você sente:"></textarea>';
+                    textDiv.innerHTML = '<textarea id="other-text-input" class="text-input" placeholder="Qual outro sintoma você sente:"></textarea>';
                     content.appendChild(textDiv);
                 }
             } else {
@@ -1126,8 +1115,8 @@
                     icon: 'target',
                     title: 'Perfeito! Você pode fazer fisioterapia online 🎉',
                     theme: 'theme-green',
-                    body: '<p>Analisei suas respostas e está tudo certo para começarmos o tratamento à distância.</p><p>E pelo seu nível de comprometimento, você tem exatamente o perfil de quem consegue resultados rápidos, porque vai seguir o plano direitinho.</p><p>Considerando sua rotina (<strong>'+summary.rotina+'</strong>), o formato online vai te economizar tempo e você já começa a sentir diferença nas primeiras semanas.</p><p>Vamos agendar sua avaliação?</p>',
-                    msg: `Oi Jana! Fiz a triagem e deu VERDE (Match!) 🎯\n\nSinto: ${s}\nIsso atrapalha: ${i}\nMinha rotina: ${summary.rotina}\n\nGostaria de agendar minha avaliação!`,
+                    body: '<p>Analisei suas respostas e está tudo certo para começarmos o tratamento à distância.</p><p>E pelo seu nível de comprometimento, você tem exatamente o perfil de quem consegue resultados rápidos, porque tem a consistência que o tratamento exige.</p><p>Considerando sua rotina (<strong>'+summary.rotina+'</strong>), o formato online vai te economizar tempo e você já começa a sentir diferença nas primeiras semanas de tratamento.</p><p>Vamos agendar sua avaliação?</p>',
+                    msg: `Oi Jana! Fiz o teste e deu VERDE (Match!) 🎯\n\nSinto: ${s}\nIsso atrapalha: ${i}\nMinha rotina: ${summary.rotina}\n\nGostaria de agendar minha avaliação!`,
                     btnText: 'Agendar agora pelo WhatsApp',
                     tip: ''
                 };
@@ -1136,8 +1125,8 @@
                     icon: 'search',
                     title: 'Entendi! Você está na fase de pesquisa (e isso é inteligente)',
                     theme: 'theme-green',
-                    body: '<p>Então deixa eu te dar mais clareza sobre como funciona:</p><ul style="list-style:none; padding-left:0; margin-bottom:16px;"><li style="margin-bottom:8px;">✓ <strong>Não é vídeo gravado</strong> - É consulta ao vivo, avaliação completa com uma fisioterapeuta especializada</li><li style="margin-bottom:8px;">✓ <strong>Não é genérico</strong> - Plano montado especificamente para o SEU corpo</li><li style="margin-bottom:8px;">✓ <strong>Não é "se vira"</strong> - Acompanhamento semanal comigo</li></ul><p>Com a sua rotina (<strong>'+summary.rotina+'</strong>), você pode fazer o tratamento sem se deslocar, no seu horário, e com a mesma qualidade de um atendimento presencial.</p><p>Se quiser tirar dúvidas específicas antes de decidir, me chama no WhatsApp. Sem compromisso, ok?</p>',
-                    msg: `Oi Jana! Fiz a triagem e deu VERDE, mas estou pesquisando 🔎\n\nSinto: ${s}\nIsso atrapalha: ${i}\nMinha rotina: ${summary.rotina}\n\nQueria entender melhor como funciona!`,
+                    body: '<p>Então deixa eu te dar mais clareza sobre como funciona:</p><ul style="list-style:none; padding-left:0; margin-bottom:16px;"><li style="margin-bottom:8px;">✓ <strong>Não é vídeo gravado</strong> - É consulta ao vivo, avaliação completa com uma fisioterapeuta especializada</li><li style="margin-bottom:8px;">✓ <strong>Não é genérico</strong> - Plano montado especificamente para o SEU corpo</li><li style="margin-bottom:8px;">✓ <strong>Não é "se vira"</strong> - Acompanhamento contínuo comigo, sessão após sessão</li></ul><p>Com a sua rotina (<strong>'+summary.rotina+'</strong>), você pode fazer o tratamento sem se deslocar, no seu horário, e com a mesma qualidade de um atendimento presencial.</p><p>Se quiser tirar dúvidas específicas antes de decidir, me chama no WhatsApp. Sem compromisso, ok?</p>',
+                    msg: `Oi Jana! Fiz o teste e deu VERDE, mas estou pesquisando 🔎\n\nSinto: ${s}\nIsso atrapalha: ${i}\nMinha rotina: ${summary.rotina}\n\nQueria entender melhor como funciona!`,
                     btnText: 'Quero entender melhor',
                     tip: 'A maioria dos meus pacientes também estava "só pesquisando" quando me encontrou. Depois descobriram que já tinham perdido meses sofrendo à toa.'
                 };
@@ -1146,8 +1135,8 @@
                     icon: 'help-circle',
                     title: 'Tranquilo! Tira sua dúvida comigo',
                     theme: 'theme-green',
-                    body: '<p>Pelo que você respondeu, a fisioterapia online PODE funcionar para você — mas como você ainda está conhecendo o formato, vou te explicar melhor:</p><p><strong>Como funciona na prática:</strong><br>→ Consulta ao vivo por videochamada (não é vídeo pronto)<br>→ Eu avalio seus movimentos, sua postura, sua rotina<br>→ Monto um plano personalizado só para você<br>→ Acompanho sua evolução em cada consulta</p><p><strong>Para quem serve:</strong><br>Pessoas com a seguinte rotina: <strong>'+summary.rotina+'</strong>, e que querem resolver o problema sem perder tempo com trânsito/sala de espera.</p><p><strong>Para quem NÃO serve:</strong><br>Quem prefere só "pegar uma lista de exercícios" sem acompanhamento. Quem prefere conviver com a dor e investir dinheiro em algo que não funciona.</p><p>Me chama no WhatsApp se quiser conversar mais sobre o seu caso específico. Sem pressão, ok?</p>',
-                    msg: `Oi Jana! Fiz a triagem (VERDE), mas só queria tirar uma dúvida 💬\n\nSinto: ${s}\nMinha rotina: ${summary.rotina}\n\nPode me ajudar com uma dúvida rápida?`,
+                    body: '<p>Pelo que você respondeu, a fisioterapia online PODE funcionar para você — mas como você ainda está conhecendo o formato, vou te explicar melhor:</p><p><strong>Como funciona na prática:</strong><br>→ Consulta ao vivo por videochamada (não é vídeo pronto)<br>→ Eu avalio seus movimentos, sua postura, sua rotina<br>→ Monto um plano de sessões personalizado só para você<br>→ Acompanho sua evolução em cada consulta</p><p>Me chama no WhatsApp se quiser conversar mais sobre o seu caso específico e tirar qualquer dúvida antes de decidirmos se o online é para você. Sem pressão, ok?</p>',
+                    msg: `Oi Jana! Fiz o teste (VERDE), mas só queria tirar uma dúvida 💬\n\nSinto: ${s}\nMinha rotina: ${summary.rotina}\n\nPode me ajudar com uma dúvida rápida?`,
                     btnText: 'Tirar dúvida pelo WhatsApp',
                     tip: 'Dica: Salva meu contato. Quando você estiver pronto para resolver de verdade, é só chamar.'
                 };
@@ -1159,8 +1148,8 @@
                     icon: 'alert-circle',
                     title: 'Quase lá! Preciso entender melhor o seu caso',
                     theme: 'theme-yellow',
-                    body: '<p>Suas respostas mostram que você PODE fazer fisioterapia online, mas alguns detalhes precisam de uma conversa mais aprofundada antes de agendarmos a consulta.</p><p>Não é nada grave — é só para eu ter certeza de montar o melhor plano possível para você desde o início.</p><p>Vamos trocar uma ideia rápida pelo WhatsApp? Leva uns 5 minutos e aí eu consigo te passar um direcionamento mais preciso.</p>',
-                    msg: `Oi Jana! Fiz a triagem e deu AMARELO 💬\n\nSinto: ${s}\nIsso atrapalha: ${i}\nMinha rotina: ${summary.rotina}\n\nPodemos conversar rapidinho sobre meu caso?`,
+                    body: '<p>Suas respostas mostram que você PODE fazer fisioterapia online, mas alguns detalhes precisam de uma conversa mais aprofundada antes de agendarmos a consulta.</p><p>Não precisa se preocupar, é só cuidado clínico. Vamos conversar para ver se o online é seguro para você e montar o melhor plano possível desde o início.</p><p>Vamos trocar uma ideia rápida pelo WhatsApp? Leva uns 5 minutos e aí eu consigo te passar um direcionamento mais preciso.</p>',
+                    msg: `Oi Jana! Fiz o teste e gostaria de conversar 💬\n\nSinto: ${s}\nIsso atrapalha: ${i}\nMinha rotina: ${summary.rotina}\n\nPodemos conversar rapidinho sobre meu caso?`,
                     btnText: 'Conversar com a Dra. Janaína',
                     tip: 'Essa etapa extra é justamente o que garante que você não vai perder tempo nem dinheiro com algo que não se encaixa no seu caso.'
                 },
@@ -1169,7 +1158,7 @@
                     title: 'Por segurança, recomendo o atendimento presencial.',
                     theme: 'theme-red',
                     body: '<p>Avaliando os sinais que você relatou, a fisioterapia presencial é a conduta clínica mais responsável para você neste momento.</p><p>Mas eu não vou te deixar na mão! Se quiser me chamar no WhatsApp, eu te oriento sobre o que fazer agora ou tento indicar um colega de confiança na sua região.</p>',
-                    msg: `Oi Jana. Fiz a triagem e deu VERMELHO 🏥\n\nSinto: ${s}\n\nGostaria de uma orientação ou indicação do que fazer.`,
+                    msg: `Oi Jana. Fiz o teste e o resultado indicou avaliação presencial.\n\nSinto: ${s}\n\nGostaria de uma orientação ou indicação do que fazer.`,
                     btnText: 'Pedir orientação no WhatsApp',
                     tip: 'A sua saúde e segurança estarão sempre em primeiro lugar.'
                 }
