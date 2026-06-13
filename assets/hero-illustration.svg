@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="80 65 1230 600" style="fill-rule:evenodd">
+<defs>
+  <linearGradient id="grad_75" x1="0.0283685" y1="614.035" x2="0.0279062" y2="604.029" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="rgb(247,238,211)"/>
+    <stop offset="0.285714" stop-color="rgb(246,241,213)"/>
+    <stop offset="0.714286" stop-color="rgb(247,239,212)"/>
+    <stop offset="0.857143" stop-color="rgb(246,237,212)"/>
+    <stop offset="1" stop-color="rgb(244,236,211)"/>
+  </linearGradient>
+  <linearGradient id="grad_74" x1="404.962" y1="13.9601" x2="426.523" y2="14.7034" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="rgb(248,236,212)"/>
+    <stop offset="0.0625" stop-color="rgb(245,240,216)"/>
+    <stop offset="0.875" stop-color="rgb(245,240,212)"/>
+    <stop offset="1" stop-color="rgb(247,239,212)"/>
+  </linearGradient>
+  <radialGradient id="radgrad_12" cx="389.434" cy="462.976" fx="379.251" fy="461.177" r="47.7743" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1 -0 -0 1 0 0)">
+    <stop offset="0" stop-color="rgb(205,107,72)"/>
+    <stop offset="0.00389155" stop-color="rgb(205,107,72)"/>
+    <stop offset="0.103502" stop-color="rgb(206,110,73)"/>
+    <stop offset="0.153308" stop-color="rgb(207,113,75)"/>
+    <stop offset="0.252919" stop-color="rgb(209,112,75)"/>
+    <stop offset="0.501946" stop-color="rgb(207,108,73)"/>
+    <stop offset="0.701167" stop-color="rgb(208,111,74)"/>
+    <stop offset="0.800778" stop-color="rgb(207,111,76)"/>
+    <stop offset="1" stop-color="rgb(207,108,71)"/>
+  </radialGradient>
+  <radialGradient id="radgrad_8" cx="371.441" cy="395.392" fx="370.117" fy="460.2" r="178.825" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1 -0 -0 1 0 0)">
+    <stop offset="0" stop-color="rgb(208,114,80)"/>
+    <stop offset="0.587516" stop-color="rgb(208,114,80)"/>
+    <stop offset="0.625014" stop-color="rgb(207,109,75)"/>
+    <stop offset="0.681262" stop-color="rgb(205,109,74)"/>
+    <stop offset="0.718761" stop-color="rgb(209,114,76)"/>
+    <stop offset="0.756259" stop-color="rgb(208,109,74)"/>
+    <stop offset="0.775009" stop-color="rgb(208,109,74)"/>
+    <stop offset="0.793758" stop-color="rgb(209,108,74)"/>
+    <stop offset="0.812507" stop-color="rgb(208,111,74)"/>
+    <stop offset="0.962501" stop-color="rgb(208,109,74)"/>
+    <stop offset="0.981251" stop-color="rgb(208,111,74)"/>
+    <stop offset="1" stop-color="rgb(208,109,74)"/>
+  </radialGradient>
+  <linearGradient id="grad_34" x1="-37.0675" y1="98.4905" x2="0.109878" y2="-0.291952" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="rgb(44,10,5)"/>
+    <stop offset="0.1" stop-color="rgb(50,13,7)"/>
+    <stop offset="0.2" stop-color="rgb(51,15,4)"/>
+    <stop offset="0.3" stop-color="rgb(44,11,2)"/>
+    <stop offset="0.4" stop-color="rgb(43,11,5)"/>
+    <stop offset="0.5" stop-color="rgb(52,13,4)"/>
+    <stop offset="0.6" stop-color="rgb(43,11,5)"/>
+    <stop offset="0.7" stop-color="rgb(42,9,4)"/>
+    <stop offset="0.8" stop-color="rgb(54,13,6)"/>
+    <stop offset="0.9" stop-color="rgb(52,13,4)"/>
+    <stop offset="1" stop-color="rgb(42,9,2)"/>
+  </linearGradient>
+  <linearGradient id="grad_32" x1="-55.8692" y1="187.538" x2="-12.7351" y2="42.7485" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="rgb(46,11,4)"/>
+    <stop offset="0.0666667" stop-color="rgb(46,11,4)"/>
+    <stop offset="0.133333" stop-color="rgb(52,13,6)"/>
+    <stop offset="0.2" stop-color="rgb(43,11,5)"/>
+    <stop offset="0.266667" stop-color="rgb(44,10,3)"/>
+    <stop offset="0.333333" stop-color="rgb(49,11,4)"/>
+    <stop offset="0.4" stop-color="rgb(45,10,2)"/>
+    <stop offset="0.466667" stop-color="rgb(43,10,3)"/>
+    <stop offset="0.533333" stop-color="rgb(55,14,6)"/>
+    <stop offset="0.6" stop-color="rgb(48,12,4)"/>
+    <stop offset="0.666667" stop-color="rgb(40,9,2)"/>
+    <stop offset="0.733333" stop-color="rgb(48,12,4)"/>
+    <stop offset="0.8" stop-color="rgb(52,13,4)"/>
+    <stop offset="0.866667" stop-color="rgb(42,9,2)"/>
+    <stop offset="0.933333" stop-color="rgb(42,9,2)"/>
+    <stop offset="1" stop-color="rgb(49,13,3)"/>
+  </linearGradient>
+  <linearGradient id="grad_23" x1="-19.9028" y1="40.4395" x2="3.11003" y2="-6.31911" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="rgb(52,11,5)"/>
+    <stop offset="0.0833333" stop-color="rgb(48,11,2)"/>
+    <stop offset="0.166667" stop-color="rgb(43,8,2)"/>
+    <stop offset="0.25" stop-color="rgb(45,8,1)"/>
+    <stop offset="0.333333" stop-color="rgb(52,11,5)"/>
+    <stop offset="0.416667" stop-color="rgb(55,12,2)"/>
+    <stop offset="0.5" stop-color="rgb(51,11,3)"/>
+    <stop offset="0.583333" stop-color="rgb(46,10,4)"/>
+    <stop offset="0.75" stop-color="rgb(52,13,6)"/>
+    <stop offset="0.833333" stop-color="rgb(48,12,4)"/>
+    <stop offset="0.916667" stop-color="rgb(49,11,4)"/>
+    <stop offset="1" stop-color="rgb(54,13,6)"/>
+  </linearGradient>
+  <radialGradient id="radgrad_25" cx="810.623" cy="86.3213" fx="790.728" fy="80.4638" r="74.3418" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.648784 0.760973 4.56584 -3.8927 0 0)">
+    <stop offset="0" stop-color="rgb(49,9,2)"/>
+    <stop offset="0.406766" stop-color="rgb(49,9,2)"/>
+    <stop offset="0.460696" stop-color="rgb(47,8,2)"/>
+    <stop offset="0.514626" stop-color="rgb(52,11,5)"/>
+    <stop offset="0.568557" stop-color="rgb(50,12,6)"/>
+    <stop offset="0.622487" stop-color="rgb(46,10,4)"/>
+    <stop offset="0.676418" stop-color="rgb(43,10,3)"/>
+    <stop offset="0.730348" stop-color="rgb(44,10,3)"/>
+    <stop offset="0.838209" stop-color="rgb(47,11,5)"/>
+    <stop offset="0.892139" stop-color="rgb(51,13,5)"/>
+    <stop offset="0.94607" stop-color="rgb(53,13,4)"/>
+    <stop offset="1" stop-color="rgb(52,11,5)"/>
+  </radialGradient>
+</defs>
+<path d="M 102 601 C 103.167 598.833, 104.333 596.667, 105.5 594.5 C 113.447 594.333, 121.395 594.167, 129.342 594 C 137.289 593.833, 145.236 593.667, 153.184 593.5 C 152.109 592.167, 151.033 590.833, 149.957 589.5 C 148.289 587.333, 146.622 585.167, 144.954 583 C 143.333 581.333, 141.667 579.667, 140 578 C 138.333 576.333, 136.667 574.667, 135 573 C 133.667 571.667, 132.333 570.333, 131 569 C 129.667 567.667, 128.333 566.333, 127 565 C 126.333 564.333, 125.667 563.667, 125 563 C 124.333 562.333, 123.667 561.667, 123 561 C 121.667 559.667, 120.333 558.333, 119 557 C 117.667 555.667, 116.333 554.333, 115 553 C 113.667 551.667, 112.333 550.333, 111 549 C 109.667 547.667, 108.333 546.333, 107 545 C 105.667 543.667, 104.333 542.333, 103 541 C 101.667 539.667, 100.333 538.333, 99 537 C 97.667 535.667, 96.333 534.333, 95 533 C 93.667 531.667, 92.333 530.333, 91 529 C 89.667 527.667, 88.333 526.333, 87 525 C 85.667 523.667, 84.333 522.333, 83 521 C 81.667 519.667, 80.333 518.333, 79 517 C 77.667 515.667, 76.333 514.333, 75 513 C 73.667 511.667, 72.333 510.333, 71 509 C 69.667 507.667, 68.333 506.333, 67 505 C 65.667 503.667, 64.333 502.333, 63 501 C 61.667 499.667, 60.333 498.333, 59 497 C 57.667 495.667, 56.333 494.333, 55 493 C 53.667 491.667, 52.333 490.333, 51 489 C 49.667 487.667, 48.333 486.333, 47 485 C 45.667 483.667, 44.333 482.333, 43 481 C 41.667 479.667, 40.333 478.333, 39 477 C 37.667 475.667, 36.333 474.333, 35 473 C 33.667 471.667, 32.333 470.333, 31 469 C 29.667 467.667, 28.333 466.333, 27 465 C 25.667 463.667, 24.333 462.333, 23 461 C 21.667 459.667, 20.333 458.333, 19 457 C 17.667 455.667, 16.333 454.333, 15 453 C 13.667 451.667, 12.333 450.333, 11 449 C 9.667 447.667, 8.333 446.333, 7 445 C 5.667 443.667, 4.333 442.333, 3 441 C 2.333 440.333, 1.667 439.667, 1 439 C 0.667 438.667, 0.333 438.333, 0 438 L 0 594 C 0.833 595.167, 1.667 596.333, 2.5 597.5 C 4.167 600, 5.833 602.5, 7.5 605 L 102 601 Z" fill="url(#grad_75)"/>
+</svg>
