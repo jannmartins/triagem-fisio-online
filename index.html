@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fisioterapia online funciona para você? | Dra. Janaina Martins</title>
-<meta name="description" content="7 perguntas rápidas para descobrir se o seu caso combina com a fisioterapia online e o que acontece numa avaliação ao vivo.">
-<meta property="og:title" content="Fisioterapia online funciona para você?">
-<meta property="og:description" content="7 perguntas rápidas sobre o que você sente e a sua rotina. Leva uns 2 minutos.">
+<title>Seu caso pode ser tratado online? Teste gratuito | Dra. Janaina Martins</title>
+<meta name="description" content="Responda 7 perguntas e descubra, em 2 minutos, se a fisioterapia online faz sentido para o que você sente.">
+<meta property="og:title" content="Fisioterapia online não é vídeo gravado">
+<meta property="og:description" content="É consulta ao vivo, por videochamada. Faça o teste gratuito e descubra se o seu caso pode ser tratado assim.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://jannmartins.github.io/triagem-fisio-online/">
 <meta property="og:image" content="https://jannmartins.github.io/triagem-fisio-online/og.png">
@@ -57,6 +57,7 @@
   html{-webkit-text-size-adjust:100%}
   body{background:var(--linho);color:var(--tinta);font-family:var(--sans);font-size:17px;line-height:1.6;min-height:100vh;display:flex;flex-direction:column}
   main{width:100%;max-width:560px;margin:0 auto;padding:28px 20px 40px;flex:1}
+  .assina{text-align:center;font-size:13px;color:var(--suave);margin:-22px 0 28px}
   .marca{font-family:var(--serif);font-style:italic;font-weight:300;color:var(--roxo);font-size:20px;text-align:center;margin-bottom:28px;letter-spacing:.2px}
   .tela{display:none;animation:entra .35s ease both}
   .tela.ativa{display:block}
@@ -124,6 +125,8 @@
   .resumo dt{font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:var(--suave);font-weight:600;margin-top:10px}
   .resumo dt:first-child{margin-top:0}
   .resumo dd{margin:2px 0 0}
+  .resumo ul{margin:4px 0 0;padding-left:18px}
+  .resumo li{margin:2px 0}
   .corpo p{font-size:16.5px}
   .avaliacao{margin:22px 0;padding:0;list-style:none;counter-reset:passo}
   .avaliacao li{counter-increment:passo;position:relative;padding:0 0 14px 40px;font-size:15.5px}
@@ -148,19 +151,19 @@
 <body>
 <main>
   <div class="marca">Minha Fisio Online</div>
+  <div class="assina">por Dra. Janaina Martins, fisioterapeuta</div>
 
   <!-- INTRO -->
   <section class="tela ativa" id="tela-intro" aria-live="polite">
-    <h1>Fisioterapia online funciona <em>para você?</em></h1>
-    <p>Quase todo mundo chega com essa dúvida. E quase todo mundo imagina vídeo gravado ou um PDF cheio de exercícios.</p>
-    <p>Não é nada disso. E dá pra você descobrir agora se o seu caso combina com o online.</p>
+    <h1>Será que o seu caso pode ser tratado <em>online?</em></h1>
+    <p>Essa é a dúvida mais comum de quem me procura. Em 7 perguntas rápidas, você descobre se a fisioterapia online faz sentido para o que você sente.</p>
     <ol class="intro-lista">
-      <li><b>1</b><span>Você responde 7 perguntas sobre o que sente e a sua rotina.</span></li>
-      <li><b>2</b><span>No caminho, entende o que dá pra avaliar e tratar pela tela.</span></li>
-      <li><b>3</b><span>No final, vê o que eu recomendo para o seu caso, com toda a sinceridade.</span></li>
+      <li><b>1</b><span>Você conta o que sente e como isso aparece na sua rotina.</span></li>
+      <li><b>2</b><span>No caminho, descobre o que é possível avaliar e tratar por videochamada.</span></li>
+      <li><b>3</b><span>No final, recebe a minha orientação sincera para o seu caso.</span></li>
     </ol>
     <button class="btn btn-roxo" onclick="comecar()">Começar o teste</button>
-    <p class="nota">Leva uns 2 minutos. Suas respostas só chegam até mim se você quiser enviar.</p>
+    <p class="nota">Leva cerca de 2 minutos. Suas respostas só chegam até mim se você decidir enviar.</p>
   </section>
 
   <!-- PERGUNTAS -->
@@ -173,7 +176,7 @@
     <h2 id="titulo"></h2>
     <p class="dica" id="dica"></p>
     <div id="opcoes"></div>
-    <textarea class="outro-texto" id="outro-texto" placeholder="Me conta com as suas palavras"></textarea>
+    <textarea class="outro-texto" id="outro-texto" placeholder="Conte com as suas palavras"></textarea>
     <div class="sabia" id="sabia" aria-live="polite"></div>
     <div class="acoes"><button class="btn btn-roxo" id="proxima" onclick="proxima()" disabled>Próxima</button></div>
   </section>
@@ -182,7 +185,7 @@
   <section class="tela" id="tela-carregando">
     <div class="carregando">
       <div class="pontos" aria-hidden="true"><i></i><i></i><i></i></div>
-      <p class="sub">Lendo suas respostas…</p>
+      <p class="sub">Analisando suas respostas…</p>
     </div>
   </section>
 
@@ -195,22 +198,22 @@
     <div class="cta">
       <a class="btn btn-roxo" id="btn-whats" href="#" target="_blank" rel="noopener" onclick="rastrearWhats()">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg>
-        <span id="btn-whats-texto">Falar com a Jana no WhatsApp</span>
+        <span id="btn-whats-texto">Conversar comigo no WhatsApp</span>
       </a>
       <button class="link" id="btn-contato" onclick="mostrarContato()">Prefiro que você me chame</button>
     </div>
 
     <div class="contato" id="contato">
-      <h3>Deixa seu contato que eu te chamo</h3>
-      <p class="sub">Sem lista de transmissão e sem spam. Só eu, falando sobre o seu caso.</p>
+      <h3>Deixe seu contato e eu chamo você</h3>
+      <p class="sub">Sem lista de transmissão e sem mensagem automática. Quem fala com você sou eu.</p>
       <form id="form-contato" onsubmit="enviarContato(event)">
         <input type="text" name="site" id="lead-site" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0">
         <input class="campo" id="lead-nome" name="nome" placeholder="Seu primeiro nome" autocomplete="given-name" required>
         <input class="campo" id="lead-whats" name="whatsapp" placeholder="WhatsApp com DDD" inputmode="tel" autocomplete="tel" required>
         <label class="aceite"><input type="checkbox" id="lead-aceite" required><span>Autorizo a Dra. Janaina Martins a me chamar no WhatsApp sobre as respostas deste teste. Meus dados não serão compartilhados com ninguém.</span></label>
-        <button class="btn btn-linha" type="submit" id="lead-btn">Enviar</button>
+        <button class="btn btn-linha" type="submit" id="lead-btn">Enviar meu contato</button>
       </form>
-      <div class="ok" id="lead-ok">Recebi! Te chamo em breve. 💜</div>
+      <div class="ok" id="lead-ok">Recebi! Vou chamar você em breve. 💜</div>
     </div>
 
     <div class="cta"><button class="link" onclick="refazer()">Refazer o teste</button></div>
@@ -226,103 +229,104 @@
 <script>
 var PERGUNTAS = [
   {
-    id: "sinto", tipo: "multi", titulo: "O que te trouxe até aqui?",
-    dica: "Marque tudo o que você sente.",
+    id: "sinto", tipo: "multi", titulo: "O que fez você procurar ajuda?",
+    dica: "Marque tudo o que vale para você.",
     grupos: [
       { nome: "Dor", opcoes: [
-        { v: "coluna", t: "Dor no pescoço, nas costas ou na lombar" },
-        { v: "membro_sup", t: "Dor no ombro, braço, punho ou mão" },
-        { v: "membro_inf", t: "Dor no quadril, joelho, tornozelo ou pé" },
-        { v: "corpo_todo", t: "Dor espalhada pelo corpo todo" }
+        { v: "coluna", t: "Dor no pescoço ou nas costas" },
+        { v: "membro_sup", t: "Dor no ombro, no braço ou na mão" },
+        { v: "membro_inf", t: "Dor no quadril, no joelho ou no pé" },
+        { v: "corpo_todo", t: "Dor espalhada pelo corpo" }
       ]},
       { nome: "Sensações", opcoes: [
         { v: "formigamento", t: "Formigamento, dormência ou choque" },
-        { v: "rigidez", t: "Corpo travado, difícil de mexer" },
-        { v: "tontura", t: "Tontura ou desequilíbrio" }
+        { v: "rigidez", t: "Sensação de corpo travado" },
+        { v: "tontura", t: "Tontura ou desequilíbrio" },
+        { v: "fraqueza", t: "Fraqueza ou cansaço em tarefas simples" }
       ]},
-      { nome: "Dia a dia", opcoes: [
-        { v: "fraqueza", t: "Fraqueza ou cansaço para coisas simples" },
-        { v: "queda", t: "Medo de cair ou de perder a independência" },
+      { nome: "Outras situações", opcoes: [
+        { v: "queda", t: "Medo de cair" },
         { v: "recuperacao", t: "Recuperação de lesão, fratura ou cirurgia" },
         { v: "neuro", t: "Sequela neurológica (AVC, Parkinson, paralisia facial)" },
         { v: "outro", t: "Outra coisa" }
       ]}
     ],
     sabia: function(r){
-      return "<strong>Você sabia?</strong> Pela tela eu consigo ver como você se move, onde dói, o que alivia e o que piora, e guiar testes de força, mobilidade e equilíbrio. A avaliação olha para o seu movimento, não só para o exame.";
+      return "<strong>Você sabia?</strong> Pela videochamada, eu observo como você se move, onde dói, o que alivia e o que piora. Também conduzo testes de força, mobilidade e equilíbrio. A avaliação olha para o seu movimento, não só para os exames.";
     }
   },
   {
-    id: "tempo", tipo: "unica", titulo: "Há quanto tempo isso acontece?",
+    id: "tempo", tipo: "unica", titulo: "Há quanto tempo você sente isso?",
     opcoes: [
       { v: "menos_1m", t: "Menos de 1 mês" },
-      { v: "1a3m", t: "Entre 1 e 3 meses" },
-      { v: "3a12m", t: "Entre 3 meses e 1 ano" },
-      { v: "anos", t: "Há anos. Já virou parte da rotina" }
+      { v: "1a3m", t: "De 1 a 3 meses" },
+      { v: "3a12m", t: "De 3 meses a 1 ano" },
+      { v: "anos", t: "Mais de 1 ano" }
     ],
     sabia: function(r){
-      if (r === "3a12m" || r === "anos") return "<strong>Você sabia?</strong> Quando a dor passa de 3 meses, ela costuma pedir outro tipo de cuidado. Ficar parada ajuda pouco. Movimento bem dosado, com acompanhamento, costuma ajudar bem mais.";
-      return "<strong>Você sabia?</strong> Cuidar cedo faz diferença. Entender o que está acontecendo agora ajuda a evitar que a dor vire companhia fixa.";
+      if (r === "3a12m" || r === "anos") return "<strong>Você sabia?</strong> Quando a dor dura mais de 3 meses, o repouso costuma ajudar pouco. O que mais ajuda é movimento na dose certa, com acompanhamento.";
+      return "<strong>Você sabia?</strong> Cuidar cedo faz diferença. Entender agora o que está acontecendo ajuda a evitar que a dor se prolongue.";
     }
   },
   {
-    id: "atrapalha", tipo: "multi", titulo: "O que isso mais atrapalha no seu dia?",
-    dica: "Pode marcar mais de uma.",
+    id: "atrapalha", tipo: "multi", exclusivo: "consigo", titulo: "O que isso mais atrapalha no seu dia a dia?",
+    dica: "Pode marcar mais de uma opção.",
     opcoes: [
-      { v: "trabalho", t: "Trabalhar (sentar, digitar, ficar em reunião)" },
-      { v: "sono", t: "Dormir" },
-      { v: "exercicio", t: "Fazer exercício ou algo que eu gosto" },
+      { v: "trabalho", t: "Trabalhar" },
+      { v: "sono", t: "Dormir bem" },
+      { v: "exercicio", t: "Fazer exercício ou atividades de lazer" },
       { v: "casa", t: "Cuidar da casa" },
-      { v: "cuidar", t: "Cuidar dos filhos ou de alguém" },
+      { v: "cuidar", t: "Cuidar de filhos ou de outra pessoa" },
       { v: "escadas", t: "Subir e descer escadas" },
-      { v: "em_pe", t: "Ficar muito tempo em pé ou caminhar" },
+      { v: "em_pe", t: "Ficar em pé ou caminhar por muito tempo" },
       { v: "peso", t: "Carregar peso" },
-      { v: "consigo", t: "Por enquanto eu levo, mas incomoda" }
+      { v: "consigo", t: "Ainda não atrapalha, mas incomoda" }
     ]
   },
   {
-    id: "tentou", tipo: "unica", titulo: "Você já tentou tratar isso antes?",
+    id: "tentou", tipo: "unica", titulo: "Você já tentou tratar isso?",
     opcoes: [
-      { v: "nunca", t: "Não, é a primeira vez que procuro ajuda" },
-      { v: "fisio_ok", t: "Já fiz fisioterapia e melhorei, mas voltou" },
-      { v: "fisio_nao", t: "Já fiz fisioterapia e não resolveu" },
-      { v: "outros", t: "Tentei remédio, médico ou outros tratamentos" },
-      { v: "sozinha", t: "Me viro sozinha com vídeos e alongamentos" }
+      { v: "nunca", t: "Não, esta é a primeira vez que procuro ajuda" },
+      { v: "fisio_ok", t: "Fiz fisioterapia e melhorei, mas o problema voltou" },
+      { v: "fisio_nao", t: "Fiz fisioterapia e não tive melhora" },
+      { v: "outros", t: "Tentei remédios, consultas médicas ou outros tratamentos" },
+      { v: "sozinha", t: "Faço exercícios por conta própria, com vídeos da internet" }
     ],
     sabia: function(r){
-      if (r === "fisio_nao" || r === "outros" || r === "fisio_ok") return "<strong>Isso não é culpa sua.</strong> Quando um tratamento não resolve, muitas vezes faltou investigar a causa com calma ou ajustar a dose do exercício para você. Exercício terapêutico tem prescrição, como remédio.";
-      if (r === "sozinha") return "<strong>Você já tem um ponto a favor:</strong> disposição para se mexer. O que muda com acompanhamento é a escolha e a dose certa dos exercícios para o seu corpo, e ajustar conforme você responde.";
-      return "<strong>Que bom que você está olhando para isso agora.</strong> Uma boa avaliação no começo evita muita tentativa e erro.";
+      if (r === "fisio_ok") return "<strong>Isso é mais comum do que parece.</strong> Quando o problema volta, vale olhar para o que mantém a dor no dia a dia e para como os exercícios continuam depois da alta.";
+      if (r === "fisio_nao" || r === "outros") return "<strong>Isso não é culpa sua.</strong> Quando um tratamento não funciona, muitas vezes faltou investigar a causa com calma ou ajustar o exercício para você. Exercício terapêutico tem dose, assim como remédio.";
+      if (r === "sozinha") return "<strong>Você já tem um ponto a favor:</strong> vontade de se mexer. Com acompanhamento, os exercícios são escolhidos para o seu corpo e ajustados conforme você responde.";
+      return "<strong>Que bom que você está cuidando disso agora.</strong> Uma boa avaliação no começo evita muita tentativa e erro.";
     }
   },
   {
-    id: "alerta", tipo: "multi", exclusivo: "nenhum", titulo: "Algum destes está acontecendo com você agora?",
-    dica: "Essa pergunta é sobre a sua segurança.",
+    id: "alerta", tipo: "multi", exclusivo: "nenhum", titulo: "Você tem algum destes sinais agora?",
+    dica: "Esta pergunta é sobre a sua segurança.",
     opcoes: [
       { v: "forca_subita", t: "Perda de força que começou de repente" },
-      { v: "cauda", t: "Dormência na região íntima ou dificuldade nova para controlar xixi ou cocô" },
+      { v: "cauda", t: "Dormência na região íntima ou dificuldade nova para controlar a urina ou o intestino" },
       { v: "febre", t: "Febre junto com a dor" },
-      { v: "queda_recente", t: "Queda ou batida recente com dor forte" },
+      { v: "queda_recente", t: "Dor forte depois de uma queda ou batida recente" },
       { v: "peito", t: "Dor no peito ou falta de ar" },
-      { v: "avc", t: "Tontura com fala enrolada, visão dupla ou rosto torto" },
-      { v: "nenhum", t: "Nenhum desses" }
+      { v: "avc", t: "Tontura com fala enrolada, visão dupla ou um lado do rosto caído" },
+      { v: "nenhum", t: "Não tenho nenhum destes sinais" }
     ]
   },
   {
     id: "imagina", tipo: "unica", titulo: "Quando você pensa em fisioterapia online, o que imagina?",
     opcoes: [
-      { v: "video", t: "Vídeos gravados para fazer sozinha" },
+      { v: "video", t: "Vídeos gravados para fazer em casa" },
       { v: "pdf", t: "Uma lista de exercícios em PDF" },
-      { v: "ao_vivo", t: "Consulta ao vivo, por vídeo, com a fisioterapeuta" },
+      { v: "ao_vivo", t: "Uma consulta ao vivo, por videochamada" },
       { v: "nao_sei", t: "Sinceramente, não faço ideia" }
     ],
     sabia: function(r){
-      var abre = r === "ao_vivo" ? "<strong>Exatamente.</strong> " : "<strong>Muita gente pensa isso, mas não é assim.</strong> ";
-      return abre + "Comigo, a fisioterapia online é consulta ao vivo, por videochamada. Começa com uma avaliação de cerca de 1 hora e cada sessão é conduzida por mim, em tempo real. Para várias dores musculares e articulares, os estudos mostram resultados parecidos com os do presencial.";
+      var abre = r === "ao_vivo" ? "<strong>Isso mesmo.</strong> " : r === "nao_sei" ? "<strong>É uma dúvida muito comum.</strong> " : "<strong>Muita gente pensa assim, mas não é isso.</strong> ";
+      return abre + "Comigo, a fisioterapia online é feita ao vivo, por videochamada. Começa com uma avaliação de cerca de 1 hora, e cada sessão é conduzida por mim, em tempo real. Para muitas dores musculares e articulares, os estudos mostram resultados semelhantes aos do atendimento presencial.";
     }
   },
   {
-    id: "momento", tipo: "unica", titulo: "E em que momento você está?",
+    id: "momento", tipo: "unica", titulo: "Em que momento você está?",
     opcoes: [
       { v: "comecar", t: "Quero começar a cuidar disso logo" },
       { v: "pesquisando", t: "Estou pesquisando as opções" },
@@ -331,7 +335,7 @@ var PERGUNTAS = [
   }
 ];
 
-var TEXTO_TEMPO = { menos_1m: "menos de 1 mês", "1a3m": "1 a 3 meses", "3a12m": "mais de 3 meses", anos: "anos" };
+var TEXTO_TEMPO = { menos_1m: "Menos de 1 mês", "1a3m": "De 1 a 3 meses", "3a12m": "De 3 meses a 1 ano", anos: "Mais de 1 ano" };
 var atual = 0, respostas = {}, outroTexto = "", resultado = null, mensagemWhats = "";
 
 function $(id){ return document.getElementById(id); }
@@ -431,50 +435,52 @@ function lista(arr){
 
 function mostrarResultado(){
   var pS = PERGUNTAS[0], pA = PERGUNTAS[2];
-  var sinto = (respostas.sinto || []).filter(function(v){ return v !== 'outro'; }).map(function(v){ return rotulo(pS, v).toLowerCase(); });
+  var sinto = (respostas.sinto || []).filter(function(v){ return v !== 'outro'; }).map(function(v){ return rotulo(pS, v); });
   if (outroTexto) sinto.push('"' + outroTexto + '"');
-  var atrapalha = (respostas.atrapalha || []).map(function(v){ return rotulo(pA, v).toLowerCase(); });
+  var atrapalha = (respostas.atrapalha || []).map(function(v){ return rotulo(pA, v); });
   var tempo = TEXTO_TEMPO[respostas.tempo] || '';
   var momento = respostas.momento;
+  function ul(arr){ return '<ul>' + arr.map(function(t){ return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>'; }
 
-  var resumo = '<dt>O que você sente</dt><dd>' + esc(cap(lista(sinto))) + '</dd>' +
-               '<dt>Há quanto tempo</dt><dd>' + esc(cap(tempo)) + '</dd>' +
-               (atrapalha.length ? '<dt>O que mais atrapalha</dt><dd>' + esc(cap(lista(atrapalha))) + '</dd>' : '');
+  var resumo = (sinto.length ? '<dt>O que você sente</dt><dd>' + ul(sinto) + '</dd>' : '') +
+               '<dt>Há quanto tempo</dt><dd>' + esc(tempo) + '</dd>' +
+               (atrapalha.length ? '<dt>Impacto no dia a dia</dt><dd>' + ul(atrapalha) + '</dd>' : '');
   $('resumo').innerHTML = resumo;
   $('resumo').style.display = resultado === 'vermelho' ? 'none' : 'block';
 
   var passos = '<ol class="avaliacao">' +
-    '<li>A gente conversa sobre a sua história: quando começou, o que piora, o que alivia e o que você quer voltar a fazer.</li>' +
-    '<li>Eu observo você se movendo pela câmera e guio testes de força, mobilidade e equilíbrio.</li>' +
-    '<li>Você sai entendendo o que está acontecendo e com um plano de exercício terapêutico pensado para a sua rotina.</li>' +
+    '<li>Conversamos sobre a sua história: quando começou, o que piora, o que alivia e o que você quer voltar a fazer.</li>' +
+    '<li>Eu observo seus movimentos pela câmera e conduzo testes de força, mobilidade e equilíbrio.</li>' +
+    '<li>Você termina a consulta entendendo o que está acontecendo e com um plano de exercícios pensado para a sua rotina.</li>' +
     '</ol>';
-  var errouImagem = respostas.imagina && respostas.imagina !== 'ao_vivo';
-  var lembrete = errouImagem ? '<p>E aquela ideia de vídeo gravado ou PDF? Agora você já sabe: é ao vivo, comigo, do começo ao fim.</p>' : '';
+  var lembrete = '';
+  if (respostas.imagina === 'video' || respostas.imagina === 'pdf') lembrete = '<p>Lembra da ideia de vídeo gravado ou PDF? Agora você já sabe: é tudo ao vivo, comigo, do começo ao fim.</p>';
+  if (respostas.imagina === 'nao_sei') lembrete = '<p>Se você não sabia como funcionava, agora já sabe: é tudo ao vivo, comigo, do começo ao fim.</p>';
 
   var selo, titulo, corpo, botao, fecho;
 
   if (resultado === 'verde'){
-    selo = 'Seu caso combina com o online';
-    titulo = 'Pelo que você contou, dá pra <em>começar online</em>.';
-    corpo = '<p>O que você descreveu é o tipo de queixa que eu avalio e trato pela tela no dia a dia. Quem confirma é a avaliação, e é exatamente por ela que a gente começa. Funciona assim:</p>' + passos + lembrete +
-      '<p>Tudo isso na sua casa, que é onde a sua rotina acontece. Sem trânsito e sem sala de espera.</p>';
+    selo = 'Seu caso pode começar online';
+    titulo = 'Pelo que você contou, o atendimento online <em>faz sentido para você</em>.';
+    corpo = '<p>Você descreveu o tipo de queixa que eu avalio e trato por videochamada todos os dias. Quem confirma é a avaliação, e é por ela que começamos. Funciona assim:</p>' + passos + lembrete +
+      '<p>Tudo isso da sua casa, onde a sua rotina acontece. Sem trânsito e sem sala de espera.</p>';
   } else if (resultado === 'amarelo'){
-    selo = 'Dá pra começar, com uma conversa antes';
-    titulo = 'O online pode ser o seu caminho, mas <em>quero te ouvir antes</em>.';
-    corpo = '<p>Algumas respostas pedem um pouco mais de cuidado: algo que começou há pouco tempo, ou uma condição que ainda não foi avaliada por ninguém. Não quer dizer que exista um problema. Quer dizer que eu prefiro entender o seu caso antes de marcar.</p>' +
-      '<p>Me chama no WhatsApp e me conta um pouco mais. Se o online fizer sentido, a gente marca a avaliação. Se eu achar que você precisa de outro profissional antes, eu te falo com sinceridade.</p>' + lembrete;
+    selo = 'Vamos conversar antes';
+    titulo = 'O atendimento online pode funcionar, mas <em>prefiro conversar antes</em>.';
+    corpo = '<p>Algumas respostas pedem um cuidado extra: um sintoma que começou há pouco tempo ou uma condição que ainda não foi avaliada. Isso não significa que exista um problema. Significa que eu quero entender melhor o seu caso antes de marcar a avaliação.</p>' +
+      '<p>Fale comigo no WhatsApp e conte um pouco mais. Se o atendimento online fizer sentido, marcamos a avaliação. Se eu achar que você precisa passar por outro profissional antes, vou dizer isso com sinceridade.</p>' + lembrete;
   } else {
     selo = 'Sua segurança vem primeiro';
-    titulo = 'Antes de qualquer fisioterapia, <em>procure atendimento médico</em>.';
-    corpo = '<p>Você marcou um sinal que precisa ser avaliado por um médico o quanto antes. Se for algo que começou agora ou está piorando, procure um pronto atendimento.</p>' +
-      '<p>Isso não quer dizer que você não vai poder fazer fisioterapia. Quer dizer que esse é o primeiro passo mais seguro. Depois dessa avaliação, se fizer sentido, estou aqui para te acompanhar.</p>';
+    titulo = 'Antes da fisioterapia, <em>procure atendimento médico</em>.';
+    corpo = '<p>Você marcou um sinal que precisa ser avaliado por um médico o quanto antes. Se ele começou agora ou está piorando, vá a um pronto atendimento.</p>' +
+      '<p>Isso não impede que você faça fisioterapia depois. Só significa que esse é o primeiro passo mais seguro. Depois da avaliação médica, se fizer sentido, estarei aqui para acompanhar você.</p>';
   }
 
   if (momento === 'comecar'){ botao = 'Quero marcar minha avaliação'; fecho = 'Quero marcar minha avaliação.'; }
-  else if (momento === 'pesquisando'){ botao = 'Quero entender como funciona'; fecho = 'Queria entender melhor como funciona.'; }
+  else if (momento === 'pesquisando'){ botao = 'Quero saber como funciona'; fecho = 'Quero saber como funciona o atendimento.'; }
   else { botao = 'Tirar minha dúvida no WhatsApp'; fecho = 'Tenho uma dúvida.'; }
-  if (resultado === 'amarelo'){ botao = 'Conversar com a Jana'; }
-  if (resultado === 'vermelho'){ botao = 'Falar com a Jana depois'; fecho = 'Fui orientada a procurar um médico antes. Queria conversar quando for possível.'; }
+  if (resultado === 'amarelo'){ botao = 'Conversar comigo no WhatsApp'; fecho = 'Quero conversar sobre o meu caso.'; }
+  if (resultado === 'vermelho'){ botao = 'Falar comigo depois'; fecho = 'Recebi a orientação de procurar um médico antes. Quero conversar quando for possível.'; }
 
   $('selo').textContent = selo;
   $('selo').classList.toggle('alerta', resultado === 'vermelho');
@@ -483,10 +489,11 @@ function mostrarResultado(){
   $('btn-whats-texto').textContent = botao;
   $('btn-whats').className = 'btn ' + (resultado === 'vermelho' ? 'btn-linha' : 'btn-roxo');
 
-  mensagemWhats = 'Oi, Jana! Fiz o teste de fisioterapia online.\n\n' +
-    'O que sinto: ' + (lista(sinto) || 'não especifiquei') + '\n' +
-    (tempo ? 'Há quanto tempo: ' + tempo + '\n' : '') +
-    (atrapalha.length ? 'O que mais atrapalha: ' + lista(atrapalha) + '\n' : '') +
+  function itens(arr){ return arr.map(function(t){ return '\n• ' + t; }).join(''); }
+  mensagemWhats = 'Olá, Dra. Janaina! Fiz o teste de fisioterapia online.\n' +
+    (sinto.length ? '\nO que eu sinto:' + itens(sinto) + '\n' : '') +
+    (tempo ? '\nHá quanto tempo: ' + tempo.toLowerCase() + '\n' : '') +
+    (atrapalha.length ? '\nImpacto no dia a dia:' + itens(atrapalha) + '\n' : '') +
     '\n' + fecho;
   $('btn-whats').href = 'https://wa.me/' + CONFIG.whatsapp + '?text=' + encodeURIComponent(mensagemWhats);
 
