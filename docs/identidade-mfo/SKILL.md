@@ -29,6 +29,9 @@ Definida em dezembro/2026, a partir da paleta escolhida por Jana e aplicada prim
 - **Títulos:** Cormorant Garamond **Bold (700)**. A palavra-chave do título vai em itálico bold, em `#8C73EA`
   (ou `#5B3FC4` em fundo lavanda). Números com `font-variant-numeric: lining-nums`.
 - **Texto, botões e formulários:** Plus Jakarta Sans 400, 500 e 600.
+- A Cormorant tem traços finos e o Bold (700) é o peso máximo dela. Para o destaque que Jana quer,
+  encorpe com contorno: `-webkit-text-stroke: .025em currentColor; paint-order: stroke fill;`
+  (em imagens, o mesmo efeito com um traço fino da própria cor). Nunca use Cormorant em peso leve.
 - Os acentos da Cormorant são altos e levemente inclinados. É o desenho da fonte, não erro.
 
 ```css
@@ -40,6 +43,7 @@ Definida em dezembro/2026, a partir da paleta escolhida por Jana e aplicada prim
 Google Fonts: `family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600`
 
 ## Estilo
+- Imagem de compartilhamento sem faixa de "teste gratuito" ou tempo no topo: headline primeiro.
 - Editorial e limpo: muito branco, moldura fina, nada de círculos decorativos, gradientes ou confete.
 - Cantos arredondados suaves (12 a 14 px) em cartões; botões em pílula.
 - Assinatura: "Dra. Janaina Martins" (sem acento), em Cormorant itálico bold.
