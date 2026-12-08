@@ -11,7 +11,7 @@ Definida em dezembro/2026, a partir da paleta escolhida por Jana e aplicada prim
 ## Cores
 | Nome | Hex | Uso |
 |---|---|---|
-| Light Purple | `#8C73EA` | Cor-assinatura. Fundos grandes, palavra em destaque nos títulos (itálico), números decorativos, barra de progresso. |
+| Light Purple | `#8C73EA` | Cor-assinatura. Fundos grandes, palavra em destaque nos títulos (só a cor muda), números decorativos, barra de progresso. |
 | Roxo profundo | `#5B3FC4` | Botões, links e textos em roxo. É o tom escuro do Light Purple. |
 | Light Lavender | `#D7C8FB` | Selos, caixas de destaque, fundo de imagem de compartilhamento. |
 | Lavanda clarinha | `#F3EEFE` | Fundo de opções marcadas e caixas "Você sabia?". |
