@@ -1,6 +1,6 @@
 ---
 name: identidade-mfo
-description: "Aplica a identidade visual da Minha Fisio Online (MFO), o atendimento de fisioterapia online da Dra. Janaina Martins: paleta lilás, Cormorant Garamond em negrito nos títulos e Plus Jakarta Sans no texto. Use sempre que Jana pedir página, quiz, post, carrossel, imagem de compartilhamento, apresentação ou documento da Minha Fisio Online, do @jannmartins ou do atendimento online, mesmo sem citar 'identidade' ou 'marca'. Para a FisioGeriatria, use a skill identidade-fg."
+description: "Aplica a identidade visual da Minha Fisio Online (MFO), o atendimento de fisioterapia online da Dra. Janaina Martins: paleta lilás, Playfair Display ExtraBold nos títulos e Plus Jakarta Sans no texto. Use sempre que Jana pedir página, quiz, post, carrossel, imagem de compartilhamento, apresentação ou documento da Minha Fisio Online, do @jannmartins ou do atendimento online, mesmo sem citar 'identidade' ou 'marca'. Para a FisioGeriatria, use a skill identidade-fg."
 ---
 
 # Identidade visual | Minha Fisio Online
@@ -26,27 +26,26 @@ Definida em dezembro/2026, a partir da paleta escolhida por Jana e aplicada prim
 - Sobre `#D7C8FB`, texto preto ou `#5B3FC4`.
 
 ## Fontes
-- **Títulos:** Cormorant Garamond **Bold (700)**. A palavra-chave do título vai em itálico bold, em `#8C73EA`
-  (ou `#5B3FC4` em fundo lavanda). Números com `font-variant-numeric: lining-nums`.
+- **Títulos e destaques:** Playfair Display **ExtraBold (800)**, escolhida por Jana em 08/12/2026 depois de
+  testar a Cormorant Garamond Bold, que ficou leve demais. A palavra-chave do título vai em itálico 800,
+  em `#8C73EA` (ou `#5B3FC4` em fundo lavanda). Entrelinha de 1,14 nos títulos. Números com
+  `font-variant-numeric: lining-nums`.
 - **Texto, botões e formulários:** Plus Jakarta Sans 400, 500 e 600.
-- A Cormorant tem traços finos e o Bold (700) é o peso máximo dela. Para o destaque que Jana quer,
-  encorpe com contorno: `-webkit-text-stroke: .025em currentColor; paint-order: stroke fill;`
-  (em imagens, o mesmo efeito com um traço fino da própria cor). Nunca use Cormorant em peso leve.
-- Os acentos da Cormorant são altos e levemente inclinados. É o desenho da fonte, não erro.
+- Nunca usar a fonte de título em peso leve: o destaque visual é parte da marca.
 
 ```css
 --mfo-roxo-claro: #8C73EA; --mfo-roxo: #5B3FC4; --mfo-lavanda: #D7C8FB; --mfo-lavanda-clara: #F3EEFE;
 --mfo-branco: #FFFFFF; --mfo-preto: #000000; --mfo-suave: #57525F;
---mfo-titulo: "Cormorant Garamond", Georgia, serif;
+--mfo-titulo: "Playfair Display", Georgia, serif;
 --mfo-texto: "Plus Jakarta Sans", system-ui, sans-serif;
 ```
-Google Fonts: `family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600`
+Google Fonts: `family=Playfair+Display:ital,wght@0,800;1,800&family=Plus+Jakarta+Sans:wght@400;500;600`
 
 ## Estilo
 - Imagem de compartilhamento sem faixa de "teste gratuito" ou tempo no topo: headline primeiro.
 - Editorial e limpo: muito branco, moldura fina, nada de círculos decorativos, gradientes ou confete.
 - Cantos arredondados suaves (12 a 14 px) em cartões; botões em pílula.
-- Assinatura: "Dra. Janaina Martins" (sem acento), em Cormorant itálico bold.
+- Assinatura: "Dra. Janaina Martins" (sem acento), em Playfair Display itálico 800.
 
 ## Texto
 Siga `docs/guia-de-copy.md` do repositório do quiz: uma voz só (primeira pessoa), "você" sem "te",
