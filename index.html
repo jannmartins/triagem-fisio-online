@@ -78,6 +78,8 @@
   .btn:active{transform:scale(.98)}
   .btn-roxo{background:var(--roxo);color:#fff}
   .btn-roxo:hover{background:var(--roxo-escuro)}
+  .btn-verde{background:#075E54;color:#fff}
+  .btn-verde:hover{background:#054A42}
   .btn-roxo:disabled{opacity:.35;cursor:not-allowed}
   .btn-linha{background:transparent;color:var(--roxo);border:1.5px solid var(--roxo)}
   .btn svg{width:20px;height:20px;flex-shrink:0}
@@ -336,6 +338,17 @@ var PERGUNTAS = [
 ];
 
 var TEXTO_TEMPO = { menos_1m: "Menos de 1 mês", "1a3m": "De 1 a 3 meses", "3a12m": "De 3 meses a 1 ano", anos: "Mais de 1 ano" };
+// Teste A/B da cor do botão do WhatsApp (roxo x verde-escuro).
+// Cada pessoa cai numa versão e fica nela. Para ver uma versão: ?botao=verde ou ?botao=roxo
+var VERSAO_BOTAO = (function(){
+  var forcada = (location.search.match(/[?&]botao=(roxo|verde)/) || [])[1];
+  if (forcada) return forcada;
+  try {
+    var v = localStorage.getItem('mfo_botao');
+    if (v !== 'roxo' && v !== 'verde'){ v = Math.random() < 0.5 ? 'roxo' : 'verde'; localStorage.setItem('mfo_botao', v); }
+    return v;
+  } catch(e){ return Math.random() < 0.5 ? 'roxo' : 'verde'; }
+})();
 var atual = 0, respostas = {}, outroTexto = "", resultado = null, mensagemWhats = "";
 
 function $(id){ return document.getElementById(id); }
@@ -487,7 +500,7 @@ function mostrarResultado(){
   $('res-titulo').innerHTML = titulo;
   $('res-corpo').innerHTML = corpo;
   $('btn-whats-texto').textContent = botao;
-  $('btn-whats').className = 'btn ' + (resultado === 'vermelho' ? 'btn-linha' : 'btn-roxo');
+  $('btn-whats').className = 'btn ' + (resultado === 'vermelho' ? 'btn-linha' : (VERSAO_BOTAO === 'verde' ? 'btn-verde' : 'btn-roxo'));
 
   function itens(arr){ return arr.map(function(t){ return '\n• ' + t; }).join(''); }
   mensagemWhats = 'Olá, Dra. Janaina! Fiz o teste de fisioterapia online.\n' +
@@ -499,12 +512,12 @@ function mostrarResultado(){
 
   $('btn-contato').style.display = (CONFIG.leadEndpoint && resultado !== 'vermelho') ? 'inline-block' : 'none';
   $('contato').classList.remove('visivel');
-  evento('quiz_resultado', { resultado: resultado });
+  evento('quiz_resultado', { resultado: resultado, versao_botao: VERSAO_BOTAO });
   mostrar('tela-resultado');
 }
 
 function rastrearWhats(){
-  evento('whatsapp_click', { resultado: resultado });
+  evento('whatsapp_click', { resultado: resultado, versao_botao: VERSAO_BOTAO });
   try { if (window.fbq) fbq('track', 'Contact'); } catch(e){}
 }
 function mostrarContato(){ $('contato').classList.add('visivel'); $('lead-nome').focus(); }
@@ -525,7 +538,7 @@ function enviarContato(e){
   });
   $('lead-btn').disabled = true; $('lead-btn').textContent = 'Enviando…';
   fetch(CONFIG.leadEndpoint, { method: 'POST', mode: 'no-cors', body: dados })
-    .then(function(){ $('form-contato').style.display = 'none'; $('lead-ok').style.display = 'block'; evento('lead', { resultado: resultado }); try { if (window.fbq) fbq('track', 'Lead'); } catch(e){} })
+    .then(function(){ $('form-contato').style.display = 'none'; $('lead-ok').style.display = 'block'; evento('lead', { resultado: resultado, versao_botao: VERSAO_BOTAO }); try { if (window.fbq) fbq('track', 'Lead'); } catch(e){} })
     .catch(function(){ $('lead-btn').disabled = false; $('lead-btn').textContent = 'Tentar de novo'; });
 }
 
