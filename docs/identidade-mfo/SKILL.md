@@ -1,6 +1,6 @@
 ---
 name: identidade-mfo
-description: "Aplica a identidade visual da Minha Fisio Online (MFO), o atendimento de fisioterapia online da Dra. Janaina Martins: paleta lilás, Playfair Display ExtraBold nos títulos e Plus Jakarta Sans no texto. Use sempre que Jana pedir página, quiz, post, carrossel, imagem de compartilhamento, apresentação ou documento da Minha Fisio Online, do @jannmartins ou do atendimento online, mesmo sem citar 'identidade' ou 'marca'. Para a FisioGeriatria, use a skill identidade-fg."
+description: "Aplica a identidade visual da Minha Fisio Online (MFO), o atendimento de fisioterapia online da Dra. Janaina Martins: paleta lilás, Bricolage Grotesque Bold nos títulos e Plus Jakarta Sans no texto. Use sempre que Jana pedir página, quiz, post, carrossel, imagem de compartilhamento, apresentação ou documento da Minha Fisio Online, do @jannmartins ou do atendimento online, mesmo sem citar 'identidade' ou 'marca'. Para a FisioGeriatria, use a skill identidade-fg."
 ---
 
 # Identidade visual | Minha Fisio Online
@@ -26,26 +26,26 @@ Definida em dezembro/2026, a partir da paleta escolhida por Jana e aplicada prim
 - Sobre `#D7C8FB`, texto preto ou `#5B3FC4`.
 
 ## Fontes
-- **Títulos e destaques:** Playfair Display **ExtraBold (800)**, escolhida por Jana em 08/12/2026 depois de
-  testar a Cormorant Garamond Bold, que ficou leve demais. A palavra-chave do título vai em itálico 800,
-  em `#8C73EA` (ou `#5B3FC4` em fundo lavanda). Entrelinha de 1,14 nos títulos. Números com
-  `font-variant-numeric: lining-nums`.
+- **Títulos e destaques:** Bricolage Grotesque **Bold (700)**, escolhida por Jana em 08/12/2026
+  (antes foram testadas Cormorant Garamond e Playfair Display). Entrelinha 1,1 e espaçamento levemente
+  fechado (-0,6 px no site). A palavra-chave do título muda de cor, em `#8C73EA` (ou `#5B3FC4` em fundo
+  lavanda), **sem itálico**: a Bricolage não tem itálico e o navegador inclinaria a letra artificialmente.
 - **Texto, botões e formulários:** Plus Jakarta Sans 400, 500 e 600.
 - Nunca usar a fonte de título em peso leve: o destaque visual é parte da marca.
 
 ```css
 --mfo-roxo-claro: #8C73EA; --mfo-roxo: #5B3FC4; --mfo-lavanda: #D7C8FB; --mfo-lavanda-clara: #F3EEFE;
 --mfo-branco: #FFFFFF; --mfo-preto: #000000; --mfo-suave: #57525F;
---mfo-titulo: "Playfair Display", Georgia, serif;
+--mfo-titulo: "Bricolage Grotesque", system-ui, sans-serif;
 --mfo-texto: "Plus Jakarta Sans", system-ui, sans-serif;
 ```
-Google Fonts: `family=Playfair+Display:ital,wght@0,800;1,800&family=Plus+Jakarta+Sans:wght@400;500;600`
+Google Fonts: `family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Plus+Jakarta+Sans:wght@400;500;600`
 
 ## Estilo
 - Imagem de compartilhamento sem faixa de "teste gratuito" ou tempo no topo: headline primeiro.
 - Editorial e limpo: muito branco, moldura fina, nada de círculos decorativos, gradientes ou confete.
 - Cantos arredondados suaves (12 a 14 px) em cartões; botões em pílula.
-- Assinatura: "Dra. Janaina Martins" (sem acento), em Playfair Display itálico 800.
+- Assinatura: "Dra. Janaina Martins" (sem acento), em Bricolage Grotesque Bold.
 
 ## Texto
 Siga `docs/guia-de-copy.md` do repositório do quiz: uma voz só (primeira pessoa), "você" sem "te",
